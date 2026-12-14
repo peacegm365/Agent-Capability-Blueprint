@@ -1,0 +1,29 @@
+{
+  "enabled": true,
+  "mode": "dynamic",
+  "auto_compaction": true,
+  "allow_auto_escalation": false,
+  "soft_ratio": 0.7,
+  "hard_ratio": 0.9,
+  "reserved_output_tokens": 4096,
+  "reserved_tool_tokens": 2048,
+  "safety_margin_tokens": 512,
+  "inject_memory_index_every_request": true,
+  "recall_on_task_change": true,
+  "recall_after_compaction": true,
+  "preflight_workflows": [
+    "build",
+    "test",
+    "release",
+    "deploy"
+  ],
+  "supported_modes": [
+    "dynamic",
+    "normal",
+    "extreme"
+  ],
+  "compact_on_task_completion": true,
+  "protect_active_working_set": true,
+  "reuse_verified_artifacts": true,
+  "require_completion_checkpoint": true
+}

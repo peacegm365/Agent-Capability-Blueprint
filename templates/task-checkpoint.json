@@ -1,0 +1,44 @@
+{
+  "task_id": "task-build",
+  "goal": "Finish build",
+  "constraints": [
+    "Use verified workflow"
+  ],
+  "acceptance": [
+    "Build succeeds"
+  ],
+  "done": [
+    "Updated source"
+  ],
+  "pending": [
+    "Run build"
+  ],
+  "next_action": "Recall build workflow",
+  "working_set": [
+    {
+      "path": "src/example.py",
+      "range": [
+        1,
+        50
+      ],
+      "revision": "example-revision",
+      "artifact_ref": "artifact-1",
+      "content_hash": "example-sha256",
+      "dependent_task_ids": [
+        "task-build"
+      ]
+    }
+  ],
+  "decisions": [],
+  "failed_attempts": [],
+  "tool_pending": [],
+  "fork_pending": [],
+  "memory_refs": [
+    "mem-build"
+  ],
+  "base_revision": "example-revision",
+  "version": 1,
+  "status": "running",
+  "completion_verified": false,
+  "result_ref": null
+}

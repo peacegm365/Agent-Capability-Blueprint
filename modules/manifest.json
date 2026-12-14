@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "modules": [
+    {
+      "id": "ACB-CORE",
+      "path": "modules/core",
+      "version": "0.2.0-draft",
+      "requires": [],
+      "optional_integrations": []
+    },
+    {
+      "id": "ACB-MEM",
+      "path": "modules/memory",
+      "version": "0.2.0-draft",
+      "requires": [
+        "core"
+      ],
+      "optional_integrations": []
+    },
+    {
+      "id": "ACB-CTX",
+      "path": "modules/context",
+      "version": "0.2.0-draft",
+      "requires": [
+        "core"
+      ],
+      "optional_integrations": [
+        "memory",
+        "shared-context"
+      ]
+    },
+    {
+      "id": "ACB-FORK",
+      "path": "modules/fork",
+      "version": "0.2.0-draft",
+      "requires": [
+        "core"
+      ],
+      "optional_integrations": [
+        "memory",
+        "context",
+        "shared-context"
+      ]
+    },
+    {
+      "id": "ACB-SHARE",
+      "path": "modules/shared-context",
+      "version": "0.2.0-draft",
+      "requires": [
+        "core"
+      ],
+      "optional_integrations": []
+    },
+    {
+      "id": "ACB-ORCH",
+      "path": "modules/orchestration",
+      "version": "0.2.0-draft",
+      "requires": [
+        "core",
+        "shared-context"
+      ],
+      "optional_integrations": [
+        "fork",
+        "memory",
+        "context"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "goal": "只读检查接口使用情况并提交报告",
+  "inheritance": {
+    "private_context": "selected",
+    "private_message_ids": [
+      "msg-12"
+    ],
+    "public_context_seq": 12,
+    "memory_access": "same_scope_read"
+  },
+  "limits": {
+    "max_tokens": 12000,
+    "timeout_seconds": 180,
+    "max_tool_calls": 30,
+    "max_depth": 1
+  },
+  "capabilities": {
+    "tools": [
+      "read_file",
+      "search_code"
+    ],
+    "write_set": [],
+    "allow_network": false
+  },
+  "idempotency_key": "fork-interface-audit-01"
+}

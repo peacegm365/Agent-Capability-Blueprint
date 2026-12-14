@@ -1,0 +1,64 @@
+{
+  "id": "round-001",
+  "scope": {
+    "owner_id": "local",
+    "project_id": "example-app",
+    "group_id": "ui"
+  },
+  "goal": "统一组件接口",
+  "phase": "planning_analysis",
+  "version": 1,
+  "input_seq": 1,
+  "participants": [
+    "session-a",
+    "session-b"
+  ],
+  "budget": {
+    "max_total_tokens": 80000,
+    "max_rounds": 3
+  },
+  "analysis_tasks": [
+    {
+      "task_id": "analysis-a",
+      "assignee": "session-a",
+      "goal": "梳理组件结构",
+      "read_only": true
+    },
+    {
+      "task_id": "analysis-b",
+      "assignee": "session-b",
+      "goal": "分析兼容风险",
+      "read_only": true
+    }
+  ],
+  "execution_tasks": [
+    {
+      "task_id": "exec-a",
+      "assignee": "session-a",
+      "goal": "实现公共接口",
+      "depends_on": [],
+      "write_set": [
+        "example/ui/core/"
+      ],
+      "acceptance": [
+        "接口测试通过"
+      ],
+      "status": "planned"
+    },
+    {
+      "task_id": "exec-b",
+      "assignee": "session-b",
+      "goal": "迁移调用者",
+      "depends_on": [
+        "exec-a"
+      ],
+      "write_set": [
+        "example/ui/pages/"
+      ],
+      "acceptance": [
+        "页面构建成功"
+      ],
+      "status": "planned"
+    }
+  ]
+}

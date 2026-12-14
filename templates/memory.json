@@ -1,0 +1,33 @@
+{
+  "id": "mem-ui-01",
+  "scope": {
+    "owner_id": "local",
+    "project_id": "example-app",
+    "group_id": "ui"
+  },
+  "category": "architecture/ui",
+  "title": "组件接口规范",
+  "summary": "统一组件接口，避免重复实现",
+  "content": "示例规范；实际内容须以用户确认和源码为准。",
+  "kind": "constraint",
+  "status": "active",
+  "tags": [
+    "ui",
+    "architecture"
+  ],
+  "sources": [
+    {
+      "source_type": "user_confirmation",
+      "locator": "conversation:example#42",
+      "captured_at": "2026-12-14T00:00:00Z"
+    }
+  ],
+  "importance": 0.9,
+  "confidence": 1.0,
+  "related_memories": [],
+  "version": 1,
+  "user_locked": false,
+  "created_by": "session-a",
+  "created_at": "2026-12-14T00:00:00Z",
+  "updated_at": "2026-12-14T00:00:00Z"
+}

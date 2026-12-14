@@ -1,0 +1,18 @@
+{
+  "id": "ACB-EXAMPLE",
+  "version": "0.1.0-draft",
+  "requires": [
+    "core"
+  ],
+  "optional_integrations": [],
+  "capabilities": [
+    "example.read"
+  ],
+  "config_namespace": "example",
+  "data_owner": "example",
+  "migration_version": 1,
+  "spec": "modules/example/SPEC.md",
+  "tests": [
+    "test_example.py"
+  ]
+}

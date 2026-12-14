@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "memory": {
+    "auto_expire": false,
+    "auto_delete": false,
+    "soft_delete": true,
+    "index_budget_tokens": 800,
+    "initial_recall_limit": 8,
+    "recall_budget_tokens": 4000,
+    "pre_compaction_checkpoint": true,
+    "semantic_search_enabled": false
+  },
+  "context": {
+    "scope": "project_and_group",
+    "sync_mode": "delta",
+    "auto_wake_peers": false
+  },
+  "fork": {
+    "enabled": true,
+    "max_concurrent_per_session": 2,
+    "max_depth": 1,
+    "default_timeout_seconds": 180,
+    "default_token_budget": 12000
+  },
+  "collaboration": {
+    "enabled_by_default": false,
+    "max_participants": 3,
+    "max_rounds": 4,
+    "phase_timeout_seconds": 300,
+    "require_explicit_budget": true
+  },
+  "security": {
+    "allow_cross_group_by_default": false,
+    "allow_ai_hard_delete": false,
+    "allow_fork_network_by_default": false
+  },
+  "context_management": {
+    "enabled": true,
+    "mode": "dynamic",
+    "auto_compaction": true,
+    "allow_auto_escalation": false,
+    "soft_ratio": 0.7,
+    "hard_ratio": 0.9,
+    "reserved_output_tokens": 4096,
+    "reserved_tool_tokens": 2048,
+    "safety_margin_tokens": 512,
+    "inject_memory_index_every_request": true,
+    "recall_on_task_change": true,
+    "recall_after_compaction": true,
+    "preflight_workflows": [
+      "build",
+      "test",
+      "release",
+      "deploy"
+    ],
+    "supported_modes": [
+      "dynamic",
+      "normal",
+      "extreme"
+    ],
+    "compact_on_task_completion": true,
+    "protect_active_working_set": true,
+    "reuse_verified_artifacts": true,
+    "require_completion_checkpoint": true
+  }
+}
